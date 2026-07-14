@@ -1,0 +1,25 @@
+{
+  "name": "RoboCam - Robot Cambodia R&D & Academy",
+  "short_name": "RoboCam",
+  "description": "Cambodia's premier robotics R&D platform, academy, and interactive robotics simulator from elementary STEM to humanoid engineering.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0E1A",
+  "theme_color": "#00F0FF",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "productivity", "utilities", "technology"]
+}
